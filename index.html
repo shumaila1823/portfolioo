@@ -1,0 +1,1061 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Shumaila | Mathematics × Technology × Creativity</title>
+<meta name="description" content="Portfolio of Shumaila — BS Mathematics student, web developer, and learner of machine learning, generative AI and RAG-based apps.">
+<meta property="og:title" content="Shumaila | Mathematics × Technology × Creativity">
+<meta property="og:description" content="Portfolio of Shumaila — BS Mathematics student, web developer, and learner of machine learning, generative AI and RAG-based apps.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231D4ED8'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='white' font-family='Georgia,serif'%3E%CF%80%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout concept: graph-paper notebook turned developer portfolio.
+   Floating glass nav, hero, tabbed skills, project cards with drawn previews. */
+:root{
+  --bg:#F1F4F9; --surface:#FFFFFF; --surface2:#E7ECF4; --glass:rgba(255,255,255,.74);
+  --fg:#0D1A2D; --muted:#46566E; --line:#D3DBE7;
+  --accent:#1D4ED8; --accent-ink:#FFFFFF; --accent-soft:rgba(29,78,216,.10);
+  --amber:#B45F06; --amber-soft:rgba(180,95,6,.12);
+  --grid:rgba(29,78,216,.07); --glyph:rgba(13,26,45,.10); --shadow:0 10px 30px rgba(13,26,45,.08);
+  --ok:#0F7B4D; --bad:#B42318; --live:#0F7B4D;
+  --f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --f-body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#08111F; --surface:#101B2E; --surface2:#16263D; --glass:rgba(16,27,46,.74);
+    --fg:#E7EDF8; --muted:#9BACC6; --line:#233750;
+    --accent:#7BA5FF; --accent-ink:#08111F; --accent-soft:rgba(123,165,255,.14);
+    --amber:#EDB155; --amber-soft:rgba(237,177,85,.14);
+    --grid:rgba(123,165,255,.07); --glyph:rgba(231,237,248,.11); --shadow:0 10px 30px rgba(0,0,0,.35);
+    --ok:#4CD39A; --bad:#FF8A7A; --live:#4CD39A; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#08111F; --surface:#101B2E; --surface2:#16263D; --glass:rgba(16,27,46,.74);
+  --fg:#E7EDF8; --muted:#9BACC6; --line:#233750;
+  --accent:#7BA5FF; --accent-ink:#08111F; --accent-soft:rgba(123,165,255,.14);
+  --amber:#EDB155; --amber-soft:rgba(237,177,85,.14);
+  --grid:rgba(123,165,255,.07); --glyph:rgba(231,237,248,.11); --shadow:0 10px 30px rgba(0,0,0,.35);
+  --ok:#4CD39A; --bad:#FF8A7A; --live:#4CD39A; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:16px;line-height:1.65;
+  padding-inline:clamp(16px,4vw,32px);padding-block:0;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--f-display);line-height:1.12;margin:0;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+svg.i{width:1.15em;height:1.15em;flex:none;fill:currentColor}
+svg.s{width:1.15em;height:1.15em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.wrap{position:relative;z-index:1;max-width:1180px;margin-inline:auto}
+section{padding-block:clamp(56px,8vw,100px);scroll-margin-top:84px}
+
+/* nav */
+.nav{position:sticky;top:calc(env(safe-area-inset-top,0px) + 10px);z-index:50;margin-top:10px;max-width:1180px;margin-inline:auto;
+  background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+.nav-in{display:flex;align-items:center;gap:10px;padding:8px 10px 8px 16px}
+.brand{font-family:var(--f-display);font-weight:800;font-size:1.15rem;text-decoration:none;display:flex;align-items:center;gap:8px;margin-right:auto}
+.brand b{color:var(--accent);font-weight:800}
+.links{display:none;gap:2px;list-style:none;margin:0;padding:0}
+.links a{display:block;padding:7px 9px;border-radius:10px;font-size:.88rem;font-weight:500;text-decoration:none;color:var(--muted);transition:.2s}
+.links a:hover{color:var(--fg);background:var(--accent-soft)}
+.links a.active{color:var(--accent);background:var(--accent-soft)}
+.icon-btn{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--fg);display:grid;place-items:center;cursor:pointer;transition:.2s;text-decoration:none}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent)}
+.menu{display:none;border-top:1px solid var(--line);padding:8px}
+.menu.open{display:grid}
+.menu a{padding:13px 14px;border-radius:10px;text-decoration:none;font-weight:500}
+.menu a:hover,.menu a.active{background:var(--accent-soft);color:var(--accent)}
+.nav .connect{display:none}
+@media(min-width:560px){.nav .connect{display:inline-flex}}
+@media(min-width:1180px){.links{display:flex}#burger{display:none}.menu.open{display:none}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 20px;border-radius:12px;font:600 .95rem var(--f-body);text-decoration:none;border:1px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer;transition:transform .2s,border-color .2s,filter .2s,box-shadow .2s;min-height:46px}
+.btn:hover{transform:translateY(-2px);border-color:var(--accent);box-shadow:var(--shadow)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.sm{padding:9px 14px;min-height:44px;font-size:.88rem}
+.btn.ghost{background:transparent}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+
+/* heads */
+.eyebrow{font:500 .78rem var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--amber);display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+.sh{max-width:720px;margin-bottom:38px}
+.sh h2{font-size:clamp(1.9rem,4.2vw,2.9rem);font-weight:800}
+.sh p{color:var(--muted);margin-top:14px;max-width:62ch}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px;min-width:0}
+.card.hov{transition:transform .25s,border-color .25s,box-shadow .25s}
+.card.hov:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:var(--shadow)}
+
+/* hero */
+.hero{padding-top:clamp(36px,6vw,68px);display:grid;gap:44px;align-items:center}
+.hero .intro{max-width:64ch}
+.hi{font:500 .9rem var(--f-mono);color:var(--accent);margin-bottom:14px}
+.hi span{background:var(--accent-soft);padding:5px 12px;border-radius:99px;display:inline-block}
+.hero h1{font-size:clamp(2.6rem,7vw,4.8rem);font-weight:800;letter-spacing:-.025em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.role{font:600 clamp(1rem,2.2vw,1.2rem) var(--f-display);margin-top:18px}
+.role i{font-style:normal;color:var(--amber);margin-inline:.35em}
+.intro{color:var(--muted);margin-top:18px;max-width:56ch;font-size:1.05rem}
+.hero .row{margin-top:28px}
+.socials{display:flex;gap:10px;margin-top:24px;align-items:center}
+.socials small{font:500 .78rem var(--f-mono);color:var(--muted);letter-spacing:.08em;text-transform:uppercase;margin-right:4px}
+
+/* about */
+.about{display:grid;gap:36px}
+@media(min-width:900px){.about{grid-template-columns:.9fr 1.1fr;gap:56px}}
+.about .lead{font-size:1.1rem}
+.about p+p{margin-top:14px}
+.tagrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tagrow span{font:500 .8rem var(--f-body);padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--surface);color:var(--muted)}
+.bring{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start}
+@media(max-width:420px){.bring{grid-template-columns:1fr}}
+.bcard{text-align:left;font:inherit;color:inherit;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;cursor:pointer;transition:.25s;display:grid;gap:8px;align-content:start;min-width:0}
+.bcard:hover,.bcard[aria-expanded="true"]{border-color:var(--accent);transform:translateY(-3px);box-shadow:var(--shadow)}
+.bcard .t{display:flex;justify-content:space-between;align-items:center;gap:8px;font:700 1rem var(--f-display)}
+.bcard .t svg{transition:transform .25s;color:var(--accent)}
+.bcard[aria-expanded="true"] .t svg{transform:rotate(45deg)}
+.bcard .d{font-size:.88rem;color:var(--muted);display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s}
+.bcard .d>span{overflow:hidden}
+.bcard[aria-expanded="true"] .d{grid-template-rows:1fr}
+
+/* skills */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{border:1px solid var(--line);background:var(--surface);color:var(--fg);padding:9px 16px;min-height:44px;border-radius:99px;font:500 .9rem var(--f-body);cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip[aria-pressed="true"],.chip[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.skpanel{animation:fadeUp .4s ease both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.skgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.sk{display:flex;align-items:center;gap:12px;text-align:left;font:inherit;color:inherit;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;cursor:pointer;transition:.25s;min-width:0}
+.sk:hover,.sk[aria-pressed="true"]{border-color:var(--accent);transform:translateY(-3px);box-shadow:var(--shadow)}
+.sk .ic{width:38px;height:38px;border-radius:10px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font:700 .9rem var(--f-mono);flex:none}
+.sk span.n{font-weight:600;font-size:.92rem;overflow-wrap:anywhere}
+.skdesc{margin-top:16px;padding:16px 18px;border-radius:14px;background:var(--accent-soft);border:1px solid var(--line);min-height:70px}
+.skdesc b{font-family:var(--f-display);color:var(--accent);display:block}
+
+/* experience */
+.tl{position:relative;display:grid;gap:22px;padding-left:30px;max-width:820px}
+.tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--accent),var(--line))}
+.tl-item{position:relative}
+.tl-item::before{content:"";position:absolute;left:-30px;top:10px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.tl-item.now::before{background:var(--live);border-color:var(--live);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(15,123,77,.5)}70%{box-shadow:0 0 0 10px rgba(15,123,77,0)}100%{box-shadow:0 0 0 0 rgba(15,123,77,0)}}
+.exp h3{font-size:1.35rem}
+.exp .org{font:500 .85rem var(--f-mono);color:var(--muted);margin-top:6px}
+.exp p.d{margin-top:14px;color:var(--muted)}
+.pill{display:inline-flex;align-items:center;gap:7px;font:600 .74rem var(--f-mono);letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border-radius:99px;background:rgba(15,123,77,.12);color:var(--live);margin-bottom:12px}
+.pill::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.25}}
+.editgrid{display:grid;gap:10px;margin-top:18px}
+@media(min-width:620px){.editgrid{grid-template-columns:1fr 1fr}}
+.ed{border:1.5px dashed var(--line);border-radius:12px;padding:12px 14px;font-size:.88rem;color:var(--muted)}
+.ed h4{font:600 .72rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--fg);margin-bottom:4px}
+.ed ul{margin:0;padding-left:18px}
+
+/* work */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.proj-grid{display:grid;gap:20px}
+@media(min-width:820px){.proj-grid{grid-template-columns:repeat(2,1fr)}}
+.proj{display:flex;flex-direction:column;gap:14px;padding:0;overflow:hidden}
+.proj.hide{display:none}
+.proj.show{animation:pop .45s ease both}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+.proj.major{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent-soft),var(--shadow)}
+.pv{background:var(--surface2);border-bottom:1px solid var(--line);aspect-ratio:16/9;max-width:100%;overflow:hidden}
+.pv svg{width:100%;height:100%;display:block;transition:transform .5s}
+.proj:hover .pv svg{transform:scale(1.04)}
+.pb{padding:4px 22px 22px;display:flex;flex-direction:column;gap:12px;flex:1}
+.proj-top{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.cat{font:500 .74rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--amber)}
+.badge{font:600 .7rem var(--f-mono);letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:99px;background:var(--accent);color:var(--accent-ink)}
+.proj h3{font-size:1.3rem}
+.proj .desc{color:var(--muted);font-size:.95rem}
+.tech{display:flex;flex-wrap:wrap;gap:6px;font:500 .76rem var(--f-mono);color:var(--accent)}
+.tech span{background:var(--accent-soft);padding:3px 9px;border-radius:6px}
+.proj .row{margin-top:auto;padding-top:6px}
+.empty{padding:24px;text-align:center;color:var(--muted)}
+
+/* creative */
+.creative{display:grid;gap:22px;align-items:center;border-style:dashed;position:relative;overflow:hidden}
+@media(min-width:760px){.creative{grid-template-columns:auto 1fr;gap:34px;padding:34px}}
+.swatch{width:120px;height:120px;border-radius:26px;background:conic-gradient(from 210deg,var(--accent),var(--amber),var(--accent-soft),var(--accent));display:grid;place-items:center;position:relative;animation:float 5s ease-in-out infinite}
+.swatch::after{content:"";position:absolute;inset:10px;border-radius:18px;background:var(--surface)}
+.swatch span{position:relative;z-index:1;font:800 2rem var(--f-display);color:var(--accent)}
+@keyframes float{50%{transform:translateY(-8px) rotate(2deg)}}
+.soon{display:inline-flex;align-items:center;gap:8px;font:600 .74rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:99px;background:var(--amber-soft);color:var(--amber);margin-bottom:12px}
+.soon::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;animation:blink 1.6s infinite}
+.creative h3{font-size:1.5rem}
+.creative p{color:var(--muted);margin-top:8px;max-width:56ch}
+
+
+/* topic sections: optimization, ML, artifacts */
+.two{display:grid;gap:20px}
+@media(min-width:900px){.two{grid-template-columns:1fr 1fr}}
+.sec-gap{margin-top:20px}
+.card h3{font-size:1.25rem;margin-bottom:12px}
+.d2{color:var(--muted);margin-bottom:14px}
+.d2 b{color:var(--fg);font-weight:600}
+.defs{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.defs li{display:grid;gap:2px}
+.defs b{font:700 1rem var(--f-display);color:var(--accent)}
+.defs span{color:var(--muted);font-size:.94rem}
+.note{color:var(--muted);font-size:.94rem;margin-top:16px;padding-top:14px;border-top:1px dashed var(--line)}
+.note em{font-style:normal;color:var(--fg);font-weight:600}
+.card .tagrow{margin-top:18px}
+.math{font:500 .92rem/1.7 var(--f-mono);background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:0 0 14px;overflow-x:auto;white-space:pre;color:var(--fg)}
+.ex{display:grid;gap:22px;align-items:center}
+@media(min-width:820px){.ex{grid-template-columns:1fr 1.1fr}}
+.plot{background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:8px}
+.plot svg{width:100%;height:auto;display:block}
+.ctable{width:100%;border-collapse:collapse;font-size:.92rem}
+.ctable th,.ctable td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left}
+.ctable th{font:600 .72rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.ctable tr.best td{color:var(--accent);font-weight:700;background:var(--accent-soft)}
+.steps{counter-reset:s;display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.steps li{counter-increment:s;display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;color:var(--muted);font-size:.95rem}
+.steps li::before{content:counter(s);width:34px;height:34px;border-radius:10px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font:700 .9rem var(--f-mono)}
+.steps li b{color:var(--fg);font-weight:600}
+.plain{margin:0;padding-left:18px;color:var(--muted);font-size:.94rem}
+.proj.wide .pb{padding-top:22px}
+@media(min-width:900px){
+  .proj.wide{display:grid;grid-template-columns:.85fr 1.15fr;gap:0}
+  .proj.wide .pv{aspect-ratio:auto;min-height:100%;border-bottom:0;border-right:1px solid var(--line);display:grid;align-items:center}
+}
+.mlproj .pipe{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px;counter-reset:p}
+.mlproj .pipe li{counter-increment:p;display:flex;align-items:center;gap:8px;font:500 .82rem var(--f-mono);padding:7px 12px;border-radius:10px;background:var(--accent-soft);color:var(--fg)}
+.mlproj .pipe li::before{content:counter(p);color:var(--accent);font-weight:700}
+.flow{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+@media(min-width:760px){.flow{grid-template-columns:repeat(4,1fr)}}
+.fstep{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px;display:grid;gap:6px;align-content:start;position:relative}
+.fstep b{font:700 1.02rem var(--f-display);color:var(--accent)}
+.fstep span{color:var(--muted);font-size:.92rem}
+.art-grid{display:grid;gap:20px}
+@media(min-width:900px){.art-grid{grid-template-columns:repeat(3,1fr)}}
+.art-grid .card{display:flex;flex-direction:column}
+.art-grid .row{margin-top:auto;padding-top:6px}
+.art-grid .cat{margin-bottom:6px;display:block}
+.olym{display:grid;gap:12px;align-items:center;border-style:dashed}
+@media(min-width:820px){.olym{grid-template-columns:1.6fr 1fr}.olym .tagrow{justify-content:flex-end;margin-top:0}}
+
+/* interests */
+.int-grid{display:grid;gap:16px}
+@media(min-width:640px){.int-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.int-grid{grid-template-columns:repeat(3,1fr)}}
+.int{position:relative;overflow:hidden;--mx:50%;--my:0%;transition:transform .25s,border-color .25s}
+.int::before{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--mx) var(--my),var(--accent-soft),transparent 70%);opacity:0;transition:opacity .3s;pointer-events:none}
+.int:hover::before{opacity:1}
+.int:hover{border-color:var(--accent);transform:translateY(-4px)}
+.int>*{position:relative}
+.int .ic{width:48px;height:48px;border-radius:14px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;margin-bottom:14px;transition:transform .35s}
+.int:hover .ic{transform:rotate(-8deg) scale(1.08)}
+.int h3{font-size:1.15rem;margin-bottom:6px}
+.int p{color:var(--muted);font-size:.93rem}
+
+/* github / linkedin */
+.dual{display:grid;gap:20px}
+@media(min-width:900px){.dual{grid-template-columns:1.2fr .8fr}}
+.code{font:400 .84rem/1.75 var(--f-mono);background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:18px;margin-top:20px;overflow-x:auto;color:var(--fg);white-space:pre}
+.code .k{color:var(--accent)}.code .s{color:var(--amber)}.code .c{color:var(--muted)}
+.prof{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.prof .big{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent)}
+.prof .big svg{width:28px;height:28px}
+.prof h3{font-size:1.45rem}
+.prof p{color:var(--muted)}
+.url{font:500 .8rem var(--f-mono);color:var(--muted);overflow-wrap:anywhere}
+
+/* contact */
+.contact{display:grid;gap:20px}
+@media(min-width:900px){.contact{grid-template-columns:.8fr 1.2fr}}
+.mailbox{display:flex;flex-direction:column;gap:14px}
+.mailaddr{font:500 1rem var(--f-mono);padding:12px 14px;border-radius:12px;background:var(--surface2);overflow-wrap:anywhere;user-select:all}
+.lnk{display:grid;gap:8px}
+.lnk a{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);text-decoration:none;font-weight:500;transition:.2s;min-height:44px}
+.lnk a:hover{border-color:var(--accent);color:var(--accent)}
+form{display:grid;gap:16px}
+.fld{display:grid;gap:6px}
+.fld label{font:600 .85rem var(--f-body)}
+.fld input,.fld textarea{width:100%;font:400 1rem var(--f-body);color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;transition:border-color .2s,box-shadow .2s}
+.fld textarea{min-height:140px;resize:vertical}
+.fld input:focus,.fld textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.fld.err input,.fld.err textarea{border-color:var(--bad)}
+.fld .msg{font-size:.8rem;color:var(--bad);min-height:1.1em}
+.formres{padding:18px;border-radius:14px;border:1px solid var(--ok);background:var(--surface2);display:grid;gap:12px}
+.formres p{font-size:.94rem}
+
+/* footer */
+footer{position:relative;z-index:1;max-width:1180px;margin-inline:auto;border-top:1px solid var(--line);padding-block:44px 36px;display:grid;gap:28px}
+@media(min-width:800px){footer{grid-template-columns:1.4fr 1fr 1fr}}
+footer h4{font:600 .78rem var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+footer .fl{display:grid;gap:4px}
+footer .fl a{text-decoration:none;color:var(--muted);font-size:.94rem;padding-block:4px}
+footer .fl a:hover{color:var(--accent)}
+footer .brand{margin:0 0 10px}
+.copy{grid-column:1/-1;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padding-top:20px}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:90;background:rgba(5,10,20,.62);display:grid;place-items:center;padding:16px;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.modal-card{background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:22px;max-width:680px;width:100%;max-height:min(88vh,100%);overflow:auto;padding:clamp(20px,4vw,34px);box-shadow:0 30px 80px rgba(0,0,0,.4);animation:pop .3s ease both;position:relative}
+.modal-card h3{font-size:clamp(1.4rem,3vw,1.9rem);margin:6px 40px 14px 0}
+.modal-card h4{font:600 .78rem var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:22px 0 10px}
+.modal-card ul{margin:0;padding-left:20px}
+@media(min-width:560px){.modal-card ul.cols{columns:2;column-gap:28px}}
+.modal-card li{margin-bottom:4px;break-inside:avoid}
+.modal .pv{border:1px solid var(--line);border-radius:12px;margin-bottom:16px}
+.close{position:absolute;top:14px;right:14px}
+
+/* misc */
+#top{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:60;width:48px;height:48px;border-radius:14px;background:var(--accent);color:var(--accent-ink);border:0;cursor:pointer;display:grid;place-items:center;box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s}
+#top.show{opacity:1;visibility:visible;transform:none}
+#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);z-index:120;background:var(--fg);color:var(--bg);padding:12px 18px;border-radius:12px;font-size:.92rem;max-width:min(92vw,460px);opacity:0;visibility:hidden;transition:.25s;box-shadow:var(--shadow)}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.js .reveal.in{opacity:1;transform:none}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .js .reveal{opacity:1;transform:none}
+}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="gh" viewBox="0 0 24 24"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></symbol>
+  <symbol id="li" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+  <symbol id="ext" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14"/></symbol>
+  <symbol id="up" viewBox="0 0 24 24"><path d="M12 19V5m0 0-6 6m6-6 6 6"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></symbol>
+  <symbol id="brain" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><path d="M8 6h8M7 7.5l4 3.2M17 7.5l-4 3.2M7 16.5l4-3.2M17 16.5l-4-3.2"/></symbol>
+  <symbol id="video" viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/></symbol>
+  <symbol id="pen" viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="m14 6 3 3"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/></symbol>
+  <symbol id="chart" viewBox="0 0 24 24"><path d="M4 20V4m0 16h16M8 16v-4m4 4V8m4 8v-6"/></symbol>
+  <symbol id="code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5M14 5l-4 14"/></symbol>
+</svg>
+
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<header class="nav" id="navbar">
+  <nav aria-label="Main navigation">
+    <div class="nav-in">
+      <a class="brand" href="#home" data-go="home" aria-label="Shumaila, back to top"><b>π</b> Shumaila</a>
+      <ul class="links" id="links"></ul>
+      <a class="btn primary sm connect" href="#contact" data-go="contact">Let's Connect</a>
+      <button class="icon-btn" id="theme" type="button" aria-label="Switch to dark mode"><svg class="s" id="themeIc"><use href="#moon"/></svg></button>
+      <button class="icon-btn" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><svg class="s" id="burgerIc"><use href="#menu"/></svg></button>
+    </div>
+    <div class="menu" id="menu"></div>
+  </nav>
+</header>
+
+<main class="wrap">
+
+<section id="home" class="hero" style="padding-top:clamp(36px,6vw,68px)">
+  <div>
+    <p class="hi"><span>Bahauddin Zakariya University, Multan</span></p>
+    <h1>Hi, I'm <em>Shumaila</em></h1>
+    <p class="role">BS Mathematics Student<i>|</i>Web Developer<i>|</i>Problem Solver<i>|</i>ML &amp; Generative AI Learner</p>
+    <p class="intro">I'm a Full-Stack Web Developer focused on building modern web applications, interactive dashboards, tools, and learning platforms. My experience includes frontend and backend development, SQL databases, API integration, and RAG-based applications. I'm continuously expanding my knowledge of Machine Learning and Generative AI while exploring Cryptography and information security. I combine technical skills, mathematical thinking, and creativity to transform ideas into practical solutions and solve real-world problems.<p>
+    <div class="row">
+      <a class="btn primary" href="#work" data-go="work">Explore My Work</a>
+      <a class="btn" href="#contact" data-go="contact">Let's Connect</a>
+      <a class="btn ghost cv-btn" href="#contact">Download CV <svg class="s"><use href="#down"/></svg></a>
+    </div>
+    <div class="socials">
+      <small>Find me</small>
+      <a class="icon-btn" href="https://github.com/shumaila1823" target="_blank" rel="noopener" aria-label="Shumaila on GitHub"><svg class="i"><use href="#gh"/></svg></a>
+      <a class="icon-btn" href="https://www.linkedin.com/in/shumaila-ramzan-9a82072b9" target="_blank" rel="noopener" aria-label="Shumaila on LinkedIn"><svg class="i"><use href="#li"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="sh reveal"><div class="eyebrow">About</div><h2>A student and developer building with math and AI</h2></div>
+  <div class="about">
+    <div class="reveal">
+      
+      <p>I enjoy transforming ideas into practical projects, from weather and inventory dashboards to learning platforms. Right now I am learning machine learning, generative AI, and how to build RAG-based apps that answer questions from your own documents, and I am exploring crypto alongside them.</p>
+      <div class="tagrow" aria-label="Areas of interest">
+        <span>Machine Learning</span><span>Generative AI</span><span>RAG Apps</span><span>Crypto</span><span>Python</span><span>Web Development</span>
+        <span>Data Analysis</span><span>Mathematical Computing</span><span>Procurement</span><span>Graphic Designing</span>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="bring" id="bring" role="group" aria-label="What I bring"></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="sh reveal"><div class="eyebrow">Skills</div><h2>What I work with</h2><p>Pick a category, then select a skill to read a short description.</p></div>
+  <div class="tabs reveal" id="skTabs" role="tablist" aria-label="Skill categories"></div>
+  <div id="skPanel" class="skpanel" role="tabpanel"></div>
+  <div class="skdesc" id="skDesc" aria-live="polite"></div>
+</section>
+
+<section id="experience">
+  <div class="sh reveal"><div class="eyebrow">Experience</div><h2>Practical experience</h2></div>
+  <div class="tl">
+    <div class="tl-item now reveal">
+      <div class="card hov exp">
+        <span class="pill">Currently Continuing</span>
+        <h3>Intern, Procurement Team</h3>
+        <div class="org">ENI Solutions</div>
+        <p class="d">ENI Solutions is a company providing Electrical, Instrumentation and Automation services, combining quality delivery with cost-saving methods, technical support and full customer service.</p>
+        <p class="d" style="margin-top:10px">As an intern in the procurement team, I am learning how the company works, including how quotations are prepared, while developing professional and technical skills.</p>
+      </div>
+    </div>
+    <div class="tl-item reveal">
+      <div class="card hov exp">
+        <h3>Intern</h3>
+        <div class="org">Faysal Bank, Shorkot Cantt Branch</div>
+        <p class="d">Gained exposure to a professional banking environment, customer communication and workplace procedures, along with practical, hands-on learning.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="sh reveal"><div class="eyebrow">Projects</div><h2>My Work</h2><p>A selection of interactive projects I've designed and developed.</p></div>
+  <div class="filters reveal" id="filters" role="group" aria-label="Filter projects"></div>
+  <div class="proj-grid" id="projGrid"></div>
+  <div class="empty" id="projEmpty" hidden>No projects in this category yet.</div>
+</section>
+
+
+<section id="optimization">
+  <div class="sh reveal"><div class="eyebrow">Optimization</div><h2>Finding the best decision within limits</h2><p>Optimization is the mathematics of choosing the best option when resources are limited. It sits behind production plans, procurement budgets, inventory levels and delivery routes.</p></div>
+
+  <div class="two">
+    <div class="card reveal">
+      <h3>The three ingredients</h3>
+      <ul class="defs">
+        <li><b>Decision variables</b><span>The quantities I can choose, such as how many units of each product to make or order.</span></li>
+        <li><b>Objective function</b><span>The single number to maximise (profit) or minimise (cost, waste, time).</span></li>
+        <li><b>Constraints</b><span>The limits that must hold, such as budget, stock, machine hours or demand.</span></li>
+      </ul>
+      <p class="note">Together they form a <em>model</em>. The set of choices that satisfy every constraint is the <em>feasible region</em>, and the best of them is the <em>optimal solution</em>.</p>
+    </div>
+    <div class="card reveal">
+      <h3>Where it is used</h3>
+      <ul class="defs">
+        <li><b>Linear programming</b><span>Straight-line objective and constraints. The foundation of the field and the focus of my work.</span></li>
+        <li><b>Integer programming</b><span>Decisions that must be whole numbers, like trucks or machines.</span></li>
+        <li><b>Nonlinear optimization</b><span>Curved objectives, used for example when training machine learning models by minimising a loss.</span></li>
+        <li><b>Duality</b><span>Every linear program has a twin problem. Solving one tells you about the other.</span></li>
+      </ul>
+      <div class="tagrow"><span>Production planning</span><span>Procurement</span><span>Inventory</span><span>Transport</span></div>
+    </div>
+  </div>
+
+  <div class="card reveal sec-gap">
+    <h3>A worked example</h3>
+    <p class="d2">A workshop makes two products. Each unit of product 1 earns 40 and each unit of product 2 earns 30. Two shared resources limit production.</p>
+    <div class="ex">
+      <div>
+        <pre class="math" aria-label="The linear programming model">Maximise  Z = 40x₁ + 30x₂
+subject to
+  x₁ +  x₂ ≤ 12
+  2x₁ + x₂ ≤ 16
+  x₁, x₂ ≥ 0</pre>
+        <table class="ctable">
+          <caption class="sr-only">Objective value at each corner point of the feasible region</caption>
+          <thead><tr><th scope="col">Corner (x₁, x₂)</th><th scope="col">Z = 40x₁ + 30x₂</th></tr></thead>
+          <tbody>
+            <tr><td>(0, 0)</td><td>0</td></tr>
+            <tr><td>(8, 0)</td><td>320</td></tr>
+            <tr><td>(0, 12)</td><td>360</td></tr>
+            <tr class="best"><td>(4, 8)</td><td>400, the maximum</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="plot"><svg viewBox="0 0 330 240" role="img" aria-label="Graph of the feasible region for the example, a four-sided shape with its best corner at x1 equals 4 and x2 equals 8">
+<g stroke="var(--line)"><line x1="40" y1="200" x2="300" y2="200"/><line x1="40" y1="200" x2="40" y2="16"/></g>
+<polygon points="40,200 152,200 96,112 40,68" fill="var(--accent)" opacity=".18" stroke="var(--accent)" stroke-width="1.5"/>
+<g stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="4 4"><line x1="40" y1="68" x2="208" y2="200"/><line x1="40" y1="24" x2="152" y2="200"/></g>
+<g fill="var(--muted)" font-size="11" font-family="IBM Plex Mono,monospace"><text x="296" y="216" text-anchor="end">x₁</text><text x="30" y="22" text-anchor="end">x₂</text>
+<text x="214" y="194">x₁ + x₂ = 12</text><text x="64" y="30">2x₁ + x₂ = 16</text></g>
+<g fill="var(--accent)"><circle cx="40" cy="200" r="4"/><circle cx="152" cy="200" r="4"/><circle cx="40" cy="68" r="4"/></g>
+<circle cx="96" cy="112" r="7" fill="var(--amber)"/>
+<line x1="102" y1="116" x2="166" y2="140" stroke="var(--amber)" stroke-width="1.5"/><text x="170" y="144" font-size="12" font-weight="700" font-family="IBM Plex Mono,monospace" fill="var(--amber)">(4, 8) Z = 400</text>
+</svg></div>
+    </div>
+    <p class="note">The best answer always sits at a corner of the feasible region. The simplex method uses this: it moves from corner to corner, improving the objective each time, until no better corner exists.</p>
+  </div>
+
+  <div class="two sec-gap">
+    <div class="card reveal">
+      <h3>The simplex method, step by step</h3>
+      <ol class="steps">
+        <li><div><b>Standardise.</b> Turn each ≤ constraint into an equation by adding a slack variable.</div></li>
+        <li><div><b>Build the tableau.</b> Put the objective in the bottom row as −c₁, …, −cₙ.</div></li>
+        <li><div><b>Choose the pivot column.</b> Pick the most negative entry in the bottom row.</div></li>
+        <li><div><b>Choose the pivot row.</b> Use the minimum positive ratio of right-hand side to column entry.</div></li>
+        <li><div><b>Pivot.</b> Apply Gauss-Jordan row operations to make the pivot 1 and clear its column.</div></li>
+        <li><div><b>Stop or repeat.</b> When the bottom row has no negative entries, read off the solution.</div></li>
+      </ol>
+    </div>
+    <div class="card reveal">
+      <h3>Minimization through duality</h3>
+      <p class="d2">Minimization problems are solved with the dual method taught in my course:</p>
+      <ol class="steps">
+        <li><div>Write the coefficient matrix of the minimization problem.</div></li>
+        <li><div>Transpose it to form the dual maximization problem.</div></li>
+        <li><div>Solve the dual with the simplex method.</div></li>
+        <li><div>Read the primal solution from the final dual tableau.</div></li>
+      </ol>
+      <p class="note">The same idea explains why a cost-minimising purchasing plan and a value-maximising pricing problem are two views of one model.</p>
+    </div>
+  </div>
+
+  <article class="card proj hov wide major reveal sec-gap">
+    <div class="pv"><svg viewBox="0 0 320 180" role="img" aria-label="Illustration of a simplex tableau with the most negative bottom-row entry highlighted as the pivot column"><rect x="14" y="14" width="292" height="152" rx="10" fill="var(--surface)" stroke="var(--line)"/><text x="28" y="34" font-size="11" font-family="IBM Plex Mono,monospace" fill="var(--muted)">simplex tableau</text><rect x="40" y="44" width="38" height="21" rx="5" fill="var(--accent)" opacity=".18"/><text x="59.0" y="58.5" text-anchor="middle" font-size="11" font-family="IBM Plex Mono,monospace" fill="var(--fg)"></text><rect x="81" y="44" width="38" height="21" rx="5" fill="var(--accent)" opacity=".18"/><text x="100.0" y="58.5" text-anchor="middle" font-size="11" font-family="IBM Plex Mono,monospace" fill="var(--fg)">x₁</text><rect x="122" y="44" width="38" height="21" rx="5" fill="var(--accent)" opacity=".18"/><text x="141.0" y="58.5" text-anchor="middle" font-size="11" font-family="IBM Plex Mono,monospace" fill="var(--fg)">x₂</text><rect x="163" y="44" width="38" height="21" rx="5" fill="var(--accent)" opacity=".18"/><text x="182.0" y="58.5" text-anchor="middle" font-size="11" font-family="IBM Plex Mono,monospace" fill="var(--fg)">s₁</text><rect x="204" y="44" width="38" height="21" rx="5" fill="var(--accent)" opacity=".18"/><text x="223.0" y="58.5" text-anchor="middle" font-size="11" font-family="IBM Plex Mono,monospace" fill="var(--fg)">s₂</text><rect x="245" y="44" width="38" height="21" rx="5" fill="var(--accent)" opacity=".18"/><text x="264.0" y="58.5" text-anchor="middle" font-size="11" font-family="IBM Plex Mono,monospace" fill="var(--fg)">RHS</text><rect x="40" y="68" width="38" height="21" rx="5" fill="var(--line)" opacity=".55"/><text x="59.0" y="82.5" text-anchor="middle" font-size="11" font-family="IBM Plex Mono,monospace" fill="var(--fg)">s₁</text><rect x="81" y="68" width="38" height="21" rx="5" fill="var(--line)" opacity=".55"/><text x="100.0" y="82.5" text-anchor="middle" font-size="11" font-family="IBM Plex Mono,monospace" fill="var(--fg)">1</text><rect x="122" y="68" width="38" height="21" rx="5" fill="var(--line)" opacity=".55"/><text x="141.0" y="82.5" text-anchor="middle" font-size="11" font-family="IBM Plex Mono,monospace" fill="var(--fg)">1</text><rect x="163" y="68" width="38" height="21" rx="5" fill="var(--line)" opacity=".55"/><text x="182.0" y="82.5" text-anchor="middle" font-size="11" font-family="IBM Plex Mono,monospace" fill="var(--fg)">1</text><rect x="204" y="68" width="38" height="21" rx="5" fill="var(--line)" opacity=".55"/><text x="223.0" y="82.5" text-anchor="middle" font-size="11" font-family="IBM Plex Mono,monospace" fill="var(--fg)">0</text><rect x="245" y="68" width="38" height="21" rx="5" fill="var(--line)" opacity=".55"/><text x="264.0" y="82.5" text-anchor="middle" font-size="11" font-family="IBM Plex Mono,monospace" fill="var(--fg)">12</text><rect x="40" y="92" width="38" height="21" rx="5" fill="var(--line)" opacity=".55"/><text x="59.0" y="106.5" text-anchor="middle" font-size="11" font-family="IBM Plex Mono,monospace" fill="var(--fg)">s₂</text><rect x="81" y="92" width="38" height="21" rx="5" fill="var(--line)" opacity=".55"/><text x="100.0" y="106.5" text-anchor="middle" font-size="11" font-family="IBM Plex Mono,monospace" fill="var(--fg)">2</text><rect x="122" y="92" width="38" height="21" rx="5" fill="var(--line)" opacity=".55"/><text x="141.0" y="106.5" text-anchor="middle" font-size="11" font-family="IBM Plex Mono,monospace" fill="var(--fg)">1</text><rect x="163" y="92" width="38" height="21" rx="5" fill="var(--line)" opacity=".55"/><text x="182.0" y="106.5" text-anchor="middle" font-size="11" font-family="IBM Plex Mono,monospace" fill="var(--fg)">0</text><rect x="204" y="92" width="38" height="21" rx="5" fill="var(--line)" opacity=".55"/><text x="223.0" y="106.5" text-anchor="middle" font-size="11" font-family="IBM Plex Mono,monospace" fill="var(--fg)">1</text><rect x="245" y="92" width="38" height="21" rx="5" fill="var(--line)" opacity=".55"/><text x="264.0" y="106.5" text-anchor="middle" font-size="11" font-family="IBM Plex Mono,monospace" fill="var(--fg)">16</text><rect x="40" y="116" width="38" height="21" rx="5" fill="var(--line)" opacity=".55"/><text x="59.0" y="130.5" text-anchor="middle" font-size="11" font-family="IBM Plex Mono,monospace" fill="var(--fg)">Z</text><rect x="81" y="116" width="38" height="21" rx="5" fill="var(--amber)" opacity=".9"/><text x="100.0" y="130.5" text-anchor="middle" font-size="11" font-family="IBM Plex Mono,monospace" fill="var(--surface)">-40</text><rect x="122" y="116" width="38" height="21" rx="5" fill="var(--line)" opacity=".55"/><text x="141.0" y="130.5" text-anchor="middle" font-size="11" font-family="IBM Plex Mono,monospace" fill="var(--fg)">-30</text><rect x="163" y="116" width="38" height="21" rx="5" fill="var(--line)" opacity=".55"/><text x="182.0" y="130.5" text-anchor="middle" font-size="11" font-family="IBM Plex Mono,monospace" fill="var(--fg)">0</text><rect x="204" y="116" width="38" height="21" rx="5" fill="var(--line)" opacity=".55"/><text x="223.0" y="130.5" text-anchor="middle" font-size="11" font-family="IBM Plex Mono,monospace" fill="var(--fg)">0</text><rect x="245" y="116" width="38" height="21" rx="5" fill="var(--line)" opacity=".55"/><text x="264.0" y="130.5" text-anchor="middle" font-size="11" font-family="IBM Plex Mono,monospace" fill="var(--fg)">0</text><rect x="14" y="150" width="0" height="0"/><text x="28" y="160" font-size="10" font-family="IBM Plex Mono,monospace" fill="var(--muted)">most negative entry = pivot column</text></svg></div>
+    <div class="pb">
+      <div class="proj-top"><span class="cat">Mathematics / Optimization</span><span class="badge">Interactive tool</span></div>
+      <h3>Simplex Solver</h3>
+      <p class="desc">An educational website for learning linear programming and optimization. It follows the classroom simplex convention exactly, so each tableau matches what is written in lectures and textbooks.</p>
+      <ul class="plain">
+        <li>Maximization with the simplex method</li>
+        <li>Minimization through the dual method</li>
+        <li>Interactive tableau, step by step</li>
+        <li>Graphical solver for two-variable problems</li>
+        <li>Learning center and practice lab</li>
+      </ul>
+      <div class="tech"><span>React</span><span>Tailwind CSS</span><span>Linear Programming</span></div>
+      <div class="row"><a class="btn primary sm" href="https://shumaila1823.github.io/simplex-solver/" target="_blank" rel="noopener">Open Simplex Solver <svg class="s" aria-hidden="true"><use href="#ext"/></svg></a>
+      <a class="btn sm" href="https://github.com/shumaila1823" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#gh"/></svg> GitHub</a></div>
+    </div>
+  </article>
+</section>
+
+<section id="ml">
+  <div class="sh reveal"><div class="eyebrow">Machine Learning</div><h2>Teaching computers to learn from data</h2><p>Machine learning finds patterns in past data and uses them to make predictions about new cases. I am studying it from the mathematics up: linear algebra, probability, calculus and optimization.</p></div>
+
+  <div class="two">
+    <div class="card reveal">
+      <h3>What I am learning</h3>
+      <ul class="defs">
+        <li><b>Supervised classification</b><span>Learning from labelled examples to predict a category, such as low, medium or high risk.</span></li>
+        <li><b>Core algorithms</b><span>K-Nearest Neighbors, Naive Bayes, Support Vector Machines, Decision Trees and Random Forests.</span></li>
+        <li><b>Dimensionality reduction</b><span>Principal Component Analysis (PCA) to simplify data while keeping its main variation.</span></li>
+        <li><b>Honest evaluation</b><span>Train and test splits, accuracy, precision, recall and confusion matrices.</span></li>
+      </ul>
+    </div>
+    <div class="card reveal">
+      <h3>Why mathematics matters here</h3>
+      <ul class="defs">
+        <li><b>Linear algebra</b><span>Data is stored as vectors and matrices, and PCA is built on eigenvectors.</span></li>
+        <li><b>Probability</b><span>Naive Bayes and model confidence come directly from probability rules.</span></li>
+        <li><b>Optimization</b><span>Training a model means minimising an error function, the same idea as in my optimization work.</span></li>
+      </ul>
+      <div class="tagrow"><span>Python</span><span>Pandas</span><span>Data Analysis</span><span>Visualization</span></div>
+    </div>
+  </div>
+
+  <article class="card sec-gap reveal mlproj">
+    <div class="proj-top"><span class="cat">Course project</span><span class="badge">Machine Learning</span></div>
+    <h3>Inventory Risk Classification</h3>
+    <p class="d2">My Machine Learning course project, built around Amna Food Industries in Multan, a food manufacturing and distribution business. The goal is to classify inventory items by risk level so managers can act before stock problems become losses.</p>
+    <ol class="pipe" aria-label="Project workflow">
+      <li>Business problem</li><li>Target and data</li><li>Preprocessing</li><li>KNN, NB, SVM, DT, RF</li><li>Evaluation</li><li>Explainability</li><li>Business actions</li>
+    </ol>
+    <p class="note">The project separates public information from clearly labelled synthetic assumptions, and uses no confidential company data. It includes a project blueprint and a dashboard.</p>
+  </article>
+</section>
+
+<section id="artifacts">
+  <div class="sh reveal"><div class="eyebrow">Artifacts</div><h2>From a real problem to a working digital artifact</h2><p>A digital artifact is working software that solves a defined problem. It is backed by a mathematical model and by evidence that it works, because a report on its own is not enough.</p></div>
+
+  <ol class="flow reveal" aria-label="How an artifact is built">
+    <li class="fstep"><b>1 · Real problem</b><span>Start from a need in a real setting, such as inventory, trust or planning.</span></li>
+    <li class="fstep"><b>2 · Mathematical model</b><span>Describe it precisely with variables, rules and equations.</span></li>
+    <li class="fstep"><b>3 · Working artifact</b><span>Build software that people can open, use and test.</span></li>
+    <li class="fstep"><b>4 · Credible evidence</b><span>Show it works with test cases, results and honest limitations.</span></li>
+  </ol>
+
+  <div class="art-grid sec-gap">
+    <article class="card hov reveal">
+      <span class="cat">Mathematical stream</span>
+      <h3>Simplex Solver</h3>
+      <p class="d2"><b>Problem:</b> students struggle to follow every tableau step of linear programming.<br><b>Model:</b> linear programming with the simplex and dual methods.<br><b>Evidence:</b> the textbook example gives x₁ = 4, x₂ = 8, Z = 400.</p>
+      <div class="row"><a class="btn sm" href="#optimization" data-go="optimization">Read more</a><a class="btn sm primary" href="https://shumaila1823.github.io/simplex-solver/" target="_blank" rel="noopener">Open tool <svg class="s" aria-hidden="true"><use href="#ext"/></svg></a></div>
+    </article>
+    <article class="card hov reveal">
+      <span class="cat">AI and industrial stream</span>
+      <h3>Inventory Risk Classification</h3>
+      <p class="d2"><b>Problem:</b> food distributors need early warning of risky stock.<br><b>Model:</b> supervised classification with KNN, Naive Bayes, SVM, Decision Tree and Random Forest.<br><b>Evidence plan:</b> test on held-out data and report accuracy and a confusion matrix.</p>
+      <div class="row"><a class="btn sm" href="#ml" data-go="ml">Read more</a></div>
+    </article>
+    <article class="card hov reveal">
+      <span class="cat">Cryptography course · Artifact 2</span>
+      <h3>Digital Signature and Certificate Verification</h3>
+      <p class="d2"><b>Problem:</b> how do we know a document is genuine and unchanged?<br><b>Model:</b> hash the document, sign the hash with a private key, verify with the public key, and check the certificate that binds the key to an identity.</p>
+      <div class="tagrow"><span>Hashing</span><span>Public-key cryptography</span><span>Certificates</span></div>
+      <div class="row"><a class="btn sm primary" href="https://shumaila1823.github.io/digital-signature-certificate-verification/" target="_blank" rel="noopener">Open tool <svg class="s" aria-hidden="true"><use href="#ext"/></svg></a></div>
+    </article>
+  </div>
+
+  <div class="card reveal sec-gap olym">
+    <div>
+      <span class="soon">Looking ahead</span>
+      <h3>CDAO 2027</h3>
+      <p class="d2">I am aiming to take part in the CASPAM Digital Artifact Olympiad 2027 at BZU Multan, where each entry must go from a real problem to a mathematical model, a working artifact and credible evidence.</p>
+    </div>
+    <div class="tagrow" aria-label="Olympiad streams"><span>Industrial</span><span>AI Research</span><span>Mathematical</span></div>
+  </div>
+</section>
+
+<section id="creative">
+  <div class="sh reveal"><div class="eyebrow">Creative Work</div><h2>Graphic design and Canva</h2></div>
+  <div class="card creative reveal">
+    <div class="swatch" aria-hidden="true"><span>Aa</span></div>
+    <div>
+      <span class="soon">Coming Soon</span>
+      <h3>Graphic Design Projects</h3>
+      <p>Creative design projects are currently in development. New visual and Canva-based work will be added soon.</p>
+    </div>
+  </div>
+</section>
+
+<section id="interests">
+  <div class="sh reveal"><div class="eyebrow">Interests</div><h2>Interests &amp; What I'm Learning</h2></div>
+  <div class="int-grid" id="intGrid"></div>
+</section>
+
+<section id="github">
+  <div class="dual">
+    <div class="card reveal">
+      <div class="eyebrow">GitHub</div>
+      <h2 style="font-size:clamp(1.7rem,3.4vw,2.4rem);font-weight:800">Explore My Code</h2>
+      <p style="color:var(--muted);margin-top:14px;max-width:60ch">My GitHub profile contains projects and experiments that reflect my journey in programming, web development, mathematics, and technology.</p>
+      <pre class="code" aria-label="Decorative code snippet describing Shumaila"><span class="k">const</span> shumaila = {
+  degree:  <span class="s">"BS Mathematics"</span>,
+  focus:   [<span class="s">"AI"</span>, <span class="s">"ML"</span>, <span class="s">"Web Development"</span>],
+  mindset: <span class="s">"Mathematics × Technology × Creativity"</span>
+};  <span class="c">// always learning</span></pre>
+      <div class="row" style="margin-top:20px"><a class="btn primary" href="https://github.com/shumaila1823" target="_blank" rel="noopener"><svg class="i"><use href="#gh"/></svg> Visit GitHub</a></div>
+    </div>
+    <div class="card prof reveal" id="linkedin">
+      <div class="big"><svg class="i"><use href="#li"/></svg></div>
+      <h3>Let's Connect Professionally</h3>
+      <p>Connect with me on LinkedIn to follow my learning journey, projects, and professional development.</p>
+      <div class="url">linkedin.com/in/shumaila-ramzan-9a82072b9</div>
+      <a class="btn primary" href="https://www.linkedin.com/in/shumaila-ramzan-9a82072b9" target="_blank" rel="noopener">Connect on LinkedIn <svg class="s"><use href="#ext"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="sh reveal"><div class="eyebrow">Contact</div><h2>Let's Work Together</h2><p>Have a project idea, collaboration opportunity, or simply want to connect? I'd be happy to hear from you.</p></div>
+  <div class="contact">
+    <div class="card mailbox reveal">
+      <h3 style="font-size:1.2rem">Email</h3>
+      <div class="mailaddr">rshumaila316@gmail.com</div>
+      <div class="row">
+        <button class="btn sm" type="button" id="copyMail"><svg class="s"><use href="#copy"/></svg> Copy</button>
+        <a class="btn sm" href="mailto:rshumaila316@gmail.com"><svg class="s"><use href="#mail"/></svg> Open email app</a>
+      </div>
+      <div class="lnk">
+        <a href="https://github.com/shumaila1823" target="_blank" rel="noopener"><svg class="i"><use href="#gh"/></svg> GitHub</a>
+        <a href="https://www.linkedin.com/in/shumaila-ramzan-9a82072b9" target="_blank" rel="noopener"><svg class="i"><use href="#li"/></svg> LinkedIn</a>
+        <a href="mailto:rshumaila316@gmail.com"><svg class="s"><use href="#mail"/></svg> Email</a>
+      </div>
+    </div>
+    <div class="card reveal">
+      <form id="form" novalidate>
+        <div class="fld" id="f-name"><label for="name">Name</label><input id="name" name="name" autocomplete="name"><div class="msg"></div></div>
+        <div class="fld" id="f-email"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"><div class="msg"></div></div>
+        <div class="fld" id="f-message"><label for="message">Message</label><textarea id="message" name="message"></textarea><div class="msg"></div></div>
+        <div><button class="btn primary" type="submit">Send Message</button></div>
+        <div class="formres" id="formres" hidden></div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div>
+    <a class="brand" href="#home" data-go="home"><b>π</b> Shumaila</a>
+    <p style="color:var(--muted);font-size:.94rem">Mathematics × Technology × Creativity</p>
+    <div class="socials" style="margin-top:16px">
+      <a class="icon-btn" href="https://github.com/shumaila1823" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i"><use href="#gh"/></svg></a>
+      <a class="icon-btn" href="https://www.linkedin.com/in/shumaila-ramzan-9a82072b9" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i"><use href="#li"/></svg></a>
+      <a class="icon-btn" href="mailto:rshumaila316@gmail.com" aria-label="Email rshumaila316@gmail.com"><svg class="s"><use href="#mail"/></svg></a>
+    </div>
+  </div>
+  <div><h4>Quick links</h4><div class="fl" id="footLinks"></div></div>
+  <div><h4>Elsewhere</h4><div class="fl"><a href="https://github.com/shumaila1823" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/shumaila-ramzan-9a82072b9" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:rshumaila316@gmail.com">rshumaila316@gmail.com</a></div></div>
+  <div class="copy">© <span id="yr">2026</span> Shumaila. All rights reserved.</div>
+</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="mTitle" id="mCard">
+    <button class="icon-btn close" type="button" id="mClose" aria-label="Close details"><svg class="s"><use href="#x"/></svg></button>
+    <div id="mBody"></div>
+  </div>
+</div>
+<button id="top" type="button" aria-label="Back to top"><svg class="s"><use href="#up"/></svg></button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* ---------- Easy-to-edit content ---------- */
+// CV file: set the path or full link to your CV (for example "assets/Shumaila_CV.pdf").
+var CV_URL = "assets/Shumaila_CV.pdf";
+// ENI Solutions details. Fill these in when ready; empty fields show an "add later" placeholder.
+var ENI = { role:"", responsibilities:[], technologies:[], projects:[], achievements:[] };
+
+var GH = "https://github.com/shumaila1823";
+var NAV = [["home","Home"],["about","About"],["skills","Skills"],["experience","Experience"],["work","My Work"],["optimization","Optimization"],["ml","ML"],["artifacts","Artifacts"],["interests","Interests"],["contact","Contact"]];
+var BRING = [
+  ["Problem Solving","I break complex problems into clear steps and work toward practical solutions."],
+  ["Continuous Learning","I keep picking up new tools and technologies and apply them in real projects."],
+  ["Mathematical Thinking","Logical, structured reasoning that supports programming, data and AI."],
+  ["Creativity","I enjoy shaping ideas into clean, engaging visual and interactive experiences."],
+  ["Technology","Comfortable with programming, web development and data tools."],
+  ["Project Development","I take ideas from concept to a working, deployed project."]
+];
+var SKILLS = [
+  {t:"Programming & Technology",items:[["Python","</>","Language I use for data work, automation and machine learning."],["HTML","<>","Structure and semantics of every page I build."],["CSS","{}","Layout, responsive design and visual polish."],["JavaScript","JS","Interactivity: filters, calculators, forms and dashboards."],["Pandas","▤","Python library for cleaning and analysing tabular data."],["Streamlit","▶","Turns Python scripts into interactive data apps."],["Git","⑂","Version control for tracking changes to code."],["GitHub","⌂","Where I host, manage and publish my projects."]]},
+  {t:"AI & Data",items:[["Machine Learning","ML","Learning patterns from data, built on linear algebra, probability and calculus."],["Generative AI","GenAI","Learning how large language models generate text, and how to prompt and build with them."],["RAG Apps","RAG","Learning to build retrieval-augmented apps that find the right passages in documents and answer from them."],["Artificial Intelligence","AI","Exploring AI tools, concepts and practical applications."],["Data Analysis","Σ","Turning raw numbers into clear findings."],["Data Visualization","▥","Showing patterns in data through charts and graphs."]]},
+  {t:"Mathematics & Computing",items:[["Crypto","₿","Learning how crypto works, from the mathematics of cryptography to blockchain basics."],["Optimization","↗","Choosing the best decision under limits, using linear programming and the simplex method."],["Mathematical Problem Solving","∫","Breaking hard problems into clear, solvable steps."],["Mathematical Computing","π","Using software to calculate, model and verify mathematics."],["Maple","M","Computer algebra system for symbolic and numeric mathematics."]]},
+  {t:"Design & Productivity",items:[["Graphic Designing","◐","Visual layout, colour and composition."],["Canva","Cv","Quick, polished designs, presentations and digital graphics."],["Microsoft Word","W","Writing and formatting professional documents."],["Microsoft Excel","X","Organising, calculating and analysing data in spreadsheets."],["Microsoft PowerPoint","P","Building clear presentations."],["MS Office","▣","Everyday productivity across the Office suite."]]}
+];
+var INTERESTS = [
+  ["Generative AI & RAG","Learning to build generative AI and RAG-based apps that answer questions from documents.","brain"],
+  ["Crypto","Exploring crypto, from the mathematics behind it to how it is used.","code"],
+  ["AI Video Creation","Interested in creating AI-powered and AI-assisted video content.","video"],
+  ["Canva","Interested in creative design, visual content, presentations, and digital graphics using Canva.","pen"],
+  ["Machine Learning","Developing my understanding of machine learning and its connection with mathematics and data.","chart"],
+  ["Web Development","Building interactive websites and improving frontend development skills.","code"]
+];var TECH=["HTML","CSS","JavaScript"];
+var P = [
+ {id:"caspam",title:"CASPAM Department Website",cat:"Web Development",tags:["web"],
+  desc:"A professional academic department website designed to present departmental information, faculty, laboratories, and contact information in a structured and responsive interface.",
+  feats:["Departmental information","Faculty","Laboratories","Contact information","Structured, responsive interface"],
+  url:"https://shumaila1823.github.io/Department_website/"},
+ {id:"fmcg",title:"FMCG Inventory Management System",cat:"Business / Web Development",tags:["business","web"],major:true,
+  desc:"An interactive inventory management dashboard designed to organize products, categories, suppliers, inventory information, reports, and business operations.",
+  feats:["Products","Categories","Suppliers","Inventory information","Reports","Business operations"],
+  url:"https://shumaila1823.github.io/FMCG_Inventory_dashboard/"},
+ {id:"sr",title:"SR Company Job Application Website",cat:"Web Development / Application",tags:["web","applications"],
+  desc:"An interactive job application website designed to guide applicants through personal information, job preferences, position selection, expected salary, and motivation.",
+  feats:["Personal information","Job preferences","Position selection","Expected salary","Motivation"],
+  url:"https://shumaila1823.github.io/SR/"},
+ {id:"calc",title:"Advanced Scientific Calculator",cat:"Mathematics / Web Development",tags:["mathematics","web"],
+  desc:"An interactive scientific calculator designed for mathematical calculations with multiple scientific and mathematical functions.",
+  feats:["Mathematical calculations","Multiple scientific functions","Mathematical functions"],
+  url:"https://shumaila1823.github.io/calculator-system/"},
+ {id:"mg",title:"MathGuide Pro",cat:"Mathematics / Education",tags:["mathematics"],major:true,
+  desc:"An interactive mathematics learning platform that combines learning resources with practical mathematical tools and interactive features.",
+  feats:["Mathematics lessons","Practice","Calculator","Equation solving","Graphing","Statistics tools","Mathematical utilities","Progress-oriented learning features"],
+  url:"https://shumaila1823.github.io/MathGuide/"},
+ {id:"weather",title:"Weatherly: Weather Dashboard",cat:"Web Development / Data",tags:["web","data"],
+  desc:"A responsive weather dashboard where you search any city in the world and see current conditions and a 7-day forecast, using live data from the Open-Meteo API.",
+  feats:["Search weather for any location","Current temperature and conditions","Humidity, wind speed, feels-like and cloud cover","7-day forecast","Live data from Open-Meteo","Responsive layout"],
+  tech:["HTML","CSS","JavaScript","Open-Meteo API","Vercel"],
+  url:"https://weather-dashboard-alpha-virid.vercel.app/"},
+ {id:"mystery",title:"Mystery Message Decoder",cat:"AI / Web Application",tags:["ai","applications"],
+  desc:"An interactive web app built with Google AI Studio around the idea \"Decode the unknown. Discover the hidden message.\"",
+  feats:["Decode hidden messages","Interactive, responsive interface","Built and hosted with Google AI Studio"],
+  tech:["Google AI Studio","Generative AI","Web App"],
+  url:"https://mystery-message-decoder-1.ai.studio/"},
+ {id:"examgenius",title:"Exam Genius",cat:"AI / Web Application",tags:["ai","applications"],
+  desc:"An exam preparation web app that helps students study and practise for their exams in one place.",
+  feats:["Exam preparation and practice","Clean, responsive interface","Deployed live on Vercel"],
+  tech:["Web App","AI","Vercel"],
+  url:"https://exam-genius-six.vercel.app"},
+ {id:"legaldoc",title:"LegalDoc Assistant",cat:"AI / Streamlit Application",tags:["ai","applications"],
+  desc:"A Streamlit app that helps people work with legal documents, built with Python and generative AI.",
+  feats:["Legal document assistance","Built with Python and Streamlit","Deployed live on Streamlit Community Cloud"],
+  tech:["Python","Streamlit","Generative AI"],
+  url:"https://legaldoc-assistant.streamlit.app/"},
+ {id:"n8nreg",title:"Student Registration Form Automation",cat:"Automation / n8n",tags:["automation"],
+  desc:"An n8n workflow for student registration. A form submission triggers the workflow, which checks the entry and stores it in one place instead of copying details by hand.",
+  feats:["Form submission trigger","Automatic validation of entries","Registrations stored in one place","No manual copying between files"],
+  tech:["n8n","Webhook","Form","Automation"]},
+ {id:"zapbot",title:"University Chatbot",cat:"Automation / Zapier",tags:["automation","ai"],
+  desc:"A Zapier-connected chatbot that answers common university questions, such as admissions and department information, so students get quick replies.",
+  feats:["Answers common student questions","Connected through Zapier","Reduces repeated questions"],
+  tech:["Zapier","Chatbot","AI"]}
+];
+var FILTERS=[["all","All"],["web","Web Development"],["ai","AI"],["data","Data"],["mathematics","Mathematics"],["business","Business"],["applications","Applications"],["automation","Automation"]];
+
+/* ---------- Helpers ---------- */
+var $=function(s,r){return (r||document).querySelector(s)};
+var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var root=document.documentElement;root.classList.add("js");
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+var toastT;
+function toast(m){var t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(toastT);toastT=setTimeout(function(){t.classList.remove("show")},3800)}
+function copyText(text,ok){
+  function fb(){var ta=document.createElement("textarea");ta.value=text;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();var r=false;try{r=document.execCommand("copy")}catch(e){}ta.remove();toast(r?ok:"Copy was blocked. Select the text and copy it manually.")}
+  try{navigator.clipboard.writeText(text).then(function(){toast(ok)},fb)}catch(e){fb()}
+}
+function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+function goTo(id){var el=document.getElementById(id);if(el)el.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"})}
+function ic(n){return '<svg class="s" aria-hidden="true"><use href="#'+n+'"/></svg>'}
+
+/* ---------- Nav ---------- */
+(function(){
+  var links=$("#links"),menu=$("#menu"),foot=$("#footLinks"),burger=$("#burger");
+  NAV.forEach(function(n){
+    var a='<a href="#'+n[0]+'" data-go="'+n[0]+'" data-spy="'+n[0]+'">'+n[1]+'</a>';
+    links.insertAdjacentHTML("beforeend","<li>"+a+"</li>");menu.insertAdjacentHTML("beforeend",a);
+    if(n[0]!=="interests")foot.insertAdjacentHTML("beforeend",'<a href="#'+n[0]+'" data-go="'+n[0]+'">'+n[1]+'</a>');
+  });
+  menu.insertAdjacentHTML("beforeend",'<a class="btn primary" href="#contact" data-go="contact" style="margin-top:6px">Let\'s Connect</a>');
+  function setMenu(o){menu.classList.toggle("open",o);burger.setAttribute("aria-expanded",o);burger.setAttribute("aria-label",o?"Close menu":"Open menu");$("#burgerIc use").setAttribute("href",o?"#x":"#menu")}
+  burger.addEventListener("click",function(){setMenu(!menu.classList.contains("open"))});
+  document.addEventListener("click",function(e){
+    var a=e.target.closest("[data-go]");
+    if(a){e.preventDefault();setMenu(false);goTo(a.getAttribute("data-go"))}
+    else if(!e.target.closest("#navbar"))setMenu(false);
+  });
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"){setMenu(false);closeModal()}});
+  var order=["home","about","skills","experience","work","optimization","ml","artifacts","creative","interests","github","contact"];
+  var map={creative:"artifacts",github:"contact"};
+  var secs=order.map(function(id){return {el:document.getElementById(id),key:map[id]||id}});
+  var topBtn=$("#top");
+  function spy(){
+    var y=window.scrollY+140,cur="home";
+    secs.forEach(function(s){if(s.el.offsetTop<=y)cur=s.key});
+    if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)cur="contact";
+    $$("[data-spy]").forEach(function(a){var on=a.getAttribute("data-spy")===cur;a.classList.toggle("active",on);if(on)a.setAttribute("aria-current","true");else a.removeAttribute("aria-current")});
+    topBtn.classList.toggle("show",scrollY>600);
+  }
+  addEventListener("scroll",spy,{passive:true});addEventListener("resize",spy);spy();
+  topBtn.addEventListener("click",function(){window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})});
+})();
+
+/* ---------- Theme ---------- */
+function effTheme(){return root.getAttribute("data-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}
+function applyThemeUi(){var d=effTheme()==="dark";$("#themeIc use").setAttribute("href",d?"#sun":"#moon");$("#theme").setAttribute("aria-label",d?"Switch to light mode":"Switch to dark mode");if(window.redrawBg)window.redrawBg()}
+(function(){
+  var s=store("theme");if(s==="dark"||s==="light")root.setAttribute("data-theme",s);
+  $("#theme").addEventListener("click",function(){var n=effTheme()==="dark"?"light":"dark";root.setAttribute("data-theme",n);store("theme",n);applyThemeUi()});
+  try{matchMedia("(prefers-color-scheme: dark)").addEventListener("change",applyThemeUi)}catch(e){}
+})();
+
+/* ---------- What I bring ---------- */
+(function(){
+  var b=$("#bring");
+  BRING.forEach(function(x,i){
+    b.insertAdjacentHTML("beforeend",'<button type="button" class="bcard" aria-expanded="false" aria-controls="bd'+i+'"><span class="t">'+esc(x[0])+ic("plus")+'</span><span class="d" id="bd'+i+'"><span>'+esc(x[1])+'</span></span></button>');
+  });
+  b.addEventListener("click",function(e){var c=e.target.closest(".bcard");if(!c)return;c.setAttribute("aria-expanded",c.getAttribute("aria-expanded")!=="true")});
+})();
+
+/* ---------- Skills ---------- */
+(function(){
+  var tabs=$("#skTabs"),panel=$("#skPanel"),desc=$("#skDesc"),cur=0;
+  function idle(){desc.innerHTML="<b>Select a skill</b>Choose any card to see what it means to me."}
+  function render(i){
+    cur=i;
+    $$(".chip",tabs).forEach(function(c,k){c.setAttribute("aria-selected",k===i);c.tabIndex=k===i?0:-1});
+    panel.classList.remove("skpanel");void panel.offsetWidth;panel.classList.add("skpanel");
+    panel.innerHTML='<div class="skgrid">'+SKILLS[i].items.map(function(s,k){return '<button type="button" class="sk" data-k="'+k+'" aria-pressed="false"><span class="ic" aria-hidden="true">'+esc(s[1])+'</span><span class="n">'+esc(s[0])+'</span></button>'}).join("")+"</div>";
+    idle();
+  }
+  SKILLS.forEach(function(s,i){var b=document.createElement("button");b.type="button";b.className="chip";b.setAttribute("role","tab");b.textContent=s.t;b.addEventListener("click",function(){render(i)});tabs.appendChild(b)});
+  tabs.addEventListener("keydown",function(e){
+    if(e.key!=="ArrowRight"&&e.key!=="ArrowLeft")return;
+    var n=(cur+(e.key==="ArrowRight"?1:-1)+SKILLS.length)%SKILLS.length;render(n);$$(".chip",tabs)[n].focus();
+  });
+  panel.addEventListener("click",function(e){
+    var b=e.target.closest(".sk");if(!b)return;
+    $$(".sk",panel).forEach(function(x){x.setAttribute("aria-pressed",x===b)});
+    var s=SKILLS[cur].items[+b.getAttribute("data-k")];desc.innerHTML="<b>"+esc(s[0])+"</b>"+esc(s[2]);
+  });
+  render(0);
+})();
+
+/* ---------- Experience: ENI placeholder ---------- */
+(function(){
+})();
+
+/* ---------- Project previews (drawn, not screenshots) ---------- */
+function preview(id){
+  var A="var(--accent)",L="var(--line)",S="var(--surface)",M="var(--muted)",W="var(--amber)";
+  var o='<svg viewBox="0 0 320 180" role="img" aria-label="';
+  var art={
+   caspam:['Illustration of a department website layout with navigation, a banner and three content columns',
+     '<rect x="20" y="16" width="280" height="148" rx="10" fill="'+S+'" stroke="'+L+'"/><rect x="20" y="16" width="280" height="22" rx="10" fill="'+A+'" opacity=".16"/><circle cx="34" cy="27" r="4" fill="'+A+'"/><rect x="200" y="24" width="20" height="5" rx="2" fill="'+M+'" opacity=".6"/><rect x="226" y="24" width="20" height="5" rx="2" fill="'+M+'" opacity=".6"/><rect x="252" y="24" width="30" height="5" rx="2" fill="'+M+'" opacity=".6"/><rect x="34" y="50" width="252" height="40" rx="6" fill="'+A+'" opacity=".22"/><rect x="46" y="62" width="110" height="8" rx="3" fill="'+A+'"/><rect x="46" y="76" width="70" height="5" rx="2" fill="'+M+'" opacity=".6"/><g fill="'+L+'"><rect x="34" y="102" width="78" height="52" rx="6"/><rect x="121" y="102" width="78" height="52" rx="6"/><rect x="208" y="102" width="78" height="52" rx="6"/></g><g fill="'+A+'"><rect x="42" y="110" width="30" height="5" rx="2"/><rect x="129" y="110" width="30" height="5" rx="2"/><rect x="216" y="110" width="30" height="5" rx="2"/></g>'],
+   fmcg:['Illustration of an inventory dashboard with summary tiles, a bar chart and a trend line',
+     '<rect x="14" y="14" width="292" height="152" rx="10" fill="'+S+'" stroke="'+L+'"/><rect x="14" y="14" width="56" height="152" rx="10" fill="'+A+'" opacity=".14"/><g fill="'+A+'"><rect x="24" y="30" width="36" height="5" rx="2"/><rect x="24" y="46" width="30" height="5" rx="2" opacity=".5"/><rect x="24" y="62" width="34" height="5" rx="2" opacity=".5"/><rect x="24" y="78" width="28" height="5" rx="2" opacity=".5"/></g><g fill="'+L+'"><rect x="80" y="26" width="64" height="30" rx="6"/><rect x="152" y="26" width="64" height="30" rx="6"/><rect x="224" y="26" width="72" height="30" rx="6"/></g><g fill="'+A+'"><rect x="88" y="34" width="28" height="8" rx="2"/><rect x="160" y="34" width="28" height="8" rx="2"/><rect x="232" y="34" width="28" height="8" rx="2"/></g><g fill="'+A+'" opacity=".85"><rect x="88" y="132" width="16" height="22"/><rect x="112" y="116" width="16" height="38"/><rect x="136" y="124" width="16" height="30"/><rect x="160" y="100" width="16" height="54"/><rect x="184" y="110" width="16" height="44"/></g><polyline points="216,140 238,122 260,130 282,100" fill="none" stroke="'+W+'" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><line x1="80" y1="154" x2="296" y2="154" stroke="'+L+'"/>'],
+   sr:['Illustration of a multi-step application form with a progress stepper and input fields',
+     '<rect x="40" y="14" width="240" height="152" rx="10" fill="'+S+'" stroke="'+L+'"/><g stroke="'+L+'" stroke-width="3"><line x1="80" y1="40" x2="240" y2="40"/></g><line x1="80" y1="40" x2="150" y2="40" stroke="'+A+'" stroke-width="3"/><circle cx="80" cy="40" r="9" fill="'+A+'"/><circle cx="160" cy="40" r="9" fill="'+A+'"/><circle cx="240" cy="40" r="9" fill="'+S+'" stroke="'+L+'" stroke-width="2"/><g fill="'+L+'"><rect x="60" y="64" width="200" height="20" rx="5"/><rect x="60" y="92" width="96" height="20" rx="5"/><rect x="164" y="92" width="96" height="20" rx="5"/></g><rect x="60" y="130" width="64" height="22" rx="6" fill="'+L+'"/><rect x="196" y="130" width="64" height="22" rx="6" fill="'+A+'"/>'],
+   calc:['Illustration of a scientific calculator with a display and a grid of keys',
+     '<rect x="100" y="10" width="120" height="160" rx="12" fill="'+S+'" stroke="'+L+'"/><rect x="110" y="20" width="100" height="32" rx="6" fill="'+A+'" opacity=".16"/><text x="204" y="43" text-anchor="end" font-size="16" font-family="IBM Plex Mono,monospace" fill="'+A+'">√π ≈ 1.77</text><g fill="'+L+'">'+(function(){var s="";for(var r=0;r<4;r++)for(var c=0;c<4;c++)s+='<rect x="'+(110+c*25)+'" y="'+(62+r*26)+'" width="21" height="20" rx="5"/>';return s})()+'</g><g fill="'+A+'"><rect x="185" y="62" width="21" height="20" rx="5"/><rect x="185" y="166" width="21" height="0"/></g><rect x="185" y="140" width="21" height="20" rx="5" fill="'+W+'"/>'],
+   mg:['Illustration of a function graph with axes and a curve beside lesson cards',
+     '<rect x="14" y="14" width="292" height="152" rx="10" fill="'+S+'" stroke="'+L+'"/><g stroke="'+L+'"><line x1="40" y1="40" x2="40" y2="146"/><line x1="40" y1="146" x2="200" y2="146"/><line x1="40" y1="93" x2="200" y2="93" stroke-dasharray="3 4"/></g><path d="M40 130 C70 40 100 40 120 93 S170 150 200 60" fill="none" stroke="'+A+'" stroke-width="3" stroke-linecap="round"/><circle cx="120" cy="93" r="5" fill="'+W+'"/><text x="52" y="34" font-size="11" font-family="IBM Plex Mono,monospace" fill="'+M+'">f(x)</text><g fill="'+L+'"><rect x="218" y="36" width="76" height="26" rx="6"/><rect x="218" y="70" width="76" height="26" rx="6"/><rect x="218" y="104" width="76" height="26" rx="6"/></g><g fill="'+A+'"><rect x="226" y="45" width="40" height="5" rx="2"/><rect x="226" y="79" width="32" height="5" rx="2"/><rect x="226" y="113" width="46" height="5" rx="2"/></g><rect x="218" y="140" width="76" height="8" rx="4" fill="'+L+'"/><rect x="218" y="140" width="46" height="8" rx="4" fill="'+W+'"/>'],
+   weather:['Illustration of a weather dashboard with a search bar, a sun and cloud icon, metric tiles and a seven-day forecast row',
+     '<rect x="14" y="14" width="292" height="152" rx="10" fill="'+S+'" stroke="'+L+'"/><rect x="28" y="26" width="170" height="16" rx="8" fill="'+L+'"/><circle cx="38" cy="34" r="3.5" fill="'+M+'"/><circle cx="62" cy="86" r="16" fill="'+W+'"/><g stroke="'+W+'" stroke-width="3" stroke-linecap="round"><line x1="62" y1="60" x2="62" y2="55"/><line x1="36" y1="86" x2="31" y2="86"/><line x1="88" y1="86" x2="93" y2="86"/><line x1="44" y1="68" x2="40" y2="64"/><line x1="80" y1="68" x2="84" y2="64"/></g><path d="M70 100a12 12 0 0 1 2-23 16 16 0 0 1 30 5 10 10 0 0 1-2 18z" fill="'+A+'" opacity=".85"/><rect x="118" y="56" width="88" height="14" rx="4" fill="'+A+'"/><rect x="118" y="78" width="60" height="6" rx="3" fill="'+M+'" opacity=".6"/><g fill="'+L+'"><rect x="218" y="52" width="76" height="26" rx="6"/><rect x="218" y="84" width="76" height="26" rx="6"/></g><g fill="'+A+'"><rect x="226" y="61" width="34" height="5" rx="2"/><rect x="226" y="93" width="28" height="5" rx="2"/></g><g fill="'+L+'">'+(function(){var s="";for(var i=0;i<7;i++)s+='<rect x="'+(28+i*38)+'" y="124" width="32" height="30" rx="6"/>';return s})()+'</g><g fill="'+W+'">'+(function(){var s="";for(var i=0;i<7;i++)s+='<circle cx="'+(44+i*38)+'" cy="134" r="3.5"/>';return s})()+'</g><g fill="'+A+'">'+(function(){var s="";for(var i=0;i<7;i++)s+='<rect x="'+(36+i*38)+'" y="144" width="16" height="4" rx="2"/>';return s})()+'</g>'],
+   mystery:['Illustration of a mystery message being decoded: scrambled symbols on the left, an arrow and a revealed message on the right',
+     '<rect x="14" y="14" width="292" height="152" rx="10" fill="'+S+'" stroke="'+L+'"/><rect x="30" y="34" width="110" height="112" rx="8" fill="'+L+'"/><g font-family="IBM Plex Mono,monospace" font-size="15" fill="'+M+'"><text x="42" y="62">#4Xk@9</text><text x="42" y="86">Qz%7!w</text><text x="42" y="110">&amp;m3$Lp</text><text x="42" y="134">8vN*2r</text></g><g stroke="'+A+'" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M150 90h26"/><path d="M168 80l10 10-10 10"/></g><rect x="186" y="34" width="104" height="112" rx="8" fill="'+A+'" opacity=".16"/><g fill="'+A+'"><rect x="198" y="52" width="76" height="8" rx="3"/><rect x="198" y="72" width="58" height="8" rx="3"/><rect x="198" y="92" width="70" height="8" rx="3"/></g><circle cx="262" cy="126" r="10" fill="'+W+'"/><path d="M257 126l4 4 7-8" fill="none" stroke="'+S+'" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>'],
+   examgenius:['Illustration of an exam practice screen with a question, answer options and a score ring',
+     '<rect x="14" y="14" width="292" height="152" rx="10" fill="'+S+'" stroke="'+L+'"/>'+'<rect x="30" y="30" width="150" height="10" rx="4" fill="'+A+'"/><rect x="30" y="50" width="200" height="6" rx="3" fill="'+L+'"/><g><rect x="30" y="72" width="170" height="20" rx="6" fill="'+L+'"/><rect x="30" y="98" width="170" height="20" rx="6" fill="'+A+'" opacity=".25" stroke="'+A+'"/><rect x="30" y="124" width="170" height="20" rx="6" fill="'+L+'"/></g><circle cx="256" cy="90" r="28" fill="none" stroke="'+L+'" stroke-width="8"/><path d="M256 62a28 28 0 1 1-26 38" fill="none" stroke="'+A+'" stroke-width="8" stroke-linecap="round"/><text x="256" y="95" text-anchor="middle" font-size="13" font-family="IBM Plex Mono,monospace" fill="'+A+'">A+</text>'],
+   legaldoc:['Illustration of a legal document with highlighted clauses beside an assistant chat bubble',
+     '<rect x="14" y="14" width="292" height="152" rx="10" fill="'+S+'" stroke="'+L+'"/>'+'<rect x="34" y="28" width="110" height="124" rx="6" fill="'+L+'" opacity=".5"/><g fill="'+M+'" opacity=".6"><rect x="46" y="44" width="60" height="5" rx="2"/><rect x="46" y="64" width="86" height="5" rx="2"/><rect x="46" y="96" width="80" height="5" rx="2"/><rect x="46" y="116" width="70" height="5" rx="2"/></g><rect x="44" y="76" width="90" height="12" rx="3" fill="'+W+'" opacity=".5"/><rect x="164" y="40" width="128" height="36" rx="10" fill="'+A+'" opacity=".18"/><rect x="176" y="54" width="90" height="6" rx="3" fill="'+A+'"/><rect x="164" y="92" width="128" height="48" rx="10" fill="'+S+'" stroke="'+L+'"/><rect x="176" y="104" width="100" height="6" rx="3" fill="'+M+'" opacity=".6"/><rect x="176" y="118" width="70" height="6" rx="3" fill="'+M+'" opacity=".6"/>'],
+   n8nreg:['Illustration of an n8n style workflow: a form node connected to a validation node and a storage node',
+     '<rect x="14" y="14" width="292" height="152" rx="10" fill="'+S+'" stroke="'+L+'"/>'+'<g stroke="'+A+'" stroke-width="2.5" fill="none"><path d="M92 90h44M184 90h44"/></g><rect x="32" y="64" width="60" height="52" rx="10" fill="'+S+'" stroke="'+A+'" stroke-width="2"/><rect x="44" y="78" width="36" height="5" rx="2" fill="'+M+'"/><rect x="44" y="90" width="36" height="5" rx="2" fill="'+M+'"/><rect x="44" y="102" width="22" height="5" rx="2" fill="'+A+'"/><rect x="136" y="64" width="48" height="52" rx="10" fill="'+A+'" opacity=".18" stroke="'+A+'" stroke-width="2"/><path d="M148 90l9 9 17-20" fill="none" stroke="'+A+'" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="228" y="64" width="60" height="52" rx="10" fill="'+S+'" stroke="'+A+'" stroke-width="2"/><g fill="'+W+'"><rect x="240" y="76" width="36" height="8" rx="2"/><rect x="240" y="90" width="36" height="8" rx="2" opacity=".7"/><rect x="240" y="104" width="36" height="8" rx="2" opacity=".45"/></g>'],
+   zapbot:['Illustration of a chatbot conversation: a student question bubble and a bot reply connected by a lightning bolt',
+     '<rect x="14" y="14" width="292" height="152" rx="10" fill="'+S+'" stroke="'+L+'"/>'+'<rect x="30" y="34" width="150" height="34" rx="12" fill="'+L+'"/><rect x="44" y="48" width="100" height="6" rx="3" fill="'+M+'" opacity=".7"/><rect x="140" y="100" width="150" height="42" rx="12" fill="'+A+'" opacity=".2" stroke="'+A+'"/><rect x="154" y="113" width="110" height="6" rx="3" fill="'+A+'"/><rect x="154" y="126" width="70" height="6" rx="3" fill="'+A+'"/><path d="M232 40l-18 30h14l-8 26 28-38h-15z" fill="'+W+'"/>']
+  }[id];
+  return o+art[0]+'">'+art[1]+"</svg>";
+}
+
+/* ---------- Projects ---------- */
+(function(){
+  var grid=$("#projGrid"),fb=$("#filters"),emptyEl=$("#projEmpty");
+  P.forEach(function(p,i){
+    grid.insertAdjacentHTML("beforeend",
+     '<article class="card proj hov reveal'+(p.major?" major":"")+'" data-tags="'+p.tags.join(" ")+'">'+
+     '<div class="pv">'+preview(p.id)+'</div><div class="pb">'+
+     '<div class="proj-top"><span class="cat">'+esc(p.cat)+'</span>'+(p.major?'<span class="badge">Major project</span>':"")+'</div>'+
+     '<h3>'+esc(p.title)+'</h3><p class="desc">'+esc(p.desc)+'</p>'+
+     '<div class="tech">'+(p.tech||TECH).map(function(t){return "<span>"+t+"</span>"}).join("")+'</div>'+
+     '<div class="row">'+(p.url?'<a class="btn primary sm" href="'+p.url+'" target="_blank" rel="noopener">View Live Project '+ic("ext")+'</a>'+
+     '<a class="btn sm" href="'+GH+'" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#gh"/></svg> GitHub</a>':'')+
+     '<button class="btn sm ghost" type="button" data-detail="'+i+'">View Details</button></div></div></article>');
+  });
+  FILTERS.forEach(function(f,i){var b=document.createElement("button");b.type="button";b.className="chip";b.textContent=f[1];b.setAttribute("data-f",f[0]);b.setAttribute("aria-pressed",i===0);fb.appendChild(b)});
+  fb.addEventListener("click",function(e){
+    var b=e.target.closest("[data-f]");if(!b)return;
+    var f=b.getAttribute("data-f"),n=0;
+    $$(".chip",fb).forEach(function(c){c.setAttribute("aria-pressed",c===b)});
+    $$(".proj",grid).forEach(function(c){
+      var ok=f==="all"||c.getAttribute("data-tags").split(" ").indexOf(f)>-1;
+      c.classList.toggle("hide",!ok);c.classList.remove("show");
+      if(ok){n++;void c.offsetWidth;c.classList.add("show","in")}
+    });
+    emptyEl.hidden=n>0;
+  });
+  grid.addEventListener("click",function(e){var b=e.target.closest("[data-detail]");if(b)openModal(+b.getAttribute("data-detail"),b)});
+})();
+
+/* ---------- Modal ---------- */
+var lastFocus=null;
+function openModal(i,from){
+  var p=P[i];lastFocus=from||null;
+  $("#mBody").innerHTML='<div class="pv">'+preview(p.id)+'</div>'+
+    '<div class="cat">'+esc(p.cat)+(p.major?" · Major project":"")+'</div><h3 id="mTitle">'+esc(p.title)+'</h3>'+
+    '<p style="color:var(--muted)">'+esc(p.desc)+'</p>'+
+    '<h4>Highlights</h4><ul class="cols">'+p.feats.map(function(f){return "<li>"+esc(f)+"</li>"}).join("")+'</ul>'+
+    '<h4>Technologies</h4><div class="tech">'+(p.tech||TECH).map(function(t){return "<span>"+t+"</span>"}).join("")+'</div>'+
+    '<div class="row" style="margin-top:26px">'+(p.url?'<a class="btn primary" href="'+p.url+'" target="_blank" rel="noopener">View Live Project '+ic("ext")+'</a>'+
+    '<a class="btn" href="'+GH+'" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#gh"/></svg> GitHub</a>':'')+'</div>';
+  $("#modal").hidden=false;document.body.style.overflow="hidden";$("#mClose").focus();
+}
+function closeModal(){var m=$("#modal");if(m.hidden)return;m.hidden=true;document.body.style.overflow="";if(lastFocus)lastFocus.focus()}
+$("#mClose").addEventListener("click",closeModal);
+$("#modal").addEventListener("click",function(e){if(e.target.id==="modal")closeModal()});
+$("#modal").addEventListener("keydown",function(e){
+  if(e.key!=="Tab")return;
+  var f=$$("a[href],button",$("#mCard"));if(!f.length)return;var a=f[0],z=f[f.length-1];
+  if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}
+});
+
+/* ---------- Interests ---------- */
+(function(){
+  var g=$("#intGrid");
+  INTERESTS.forEach(function(x){g.insertAdjacentHTML("beforeend",'<article class="card int reveal"><div class="ic">'+ic(x[2])+'</div><h3>'+esc(x[0])+'</h3><p>'+esc(x[1])+'</p></article>')});
+  $$(".int",g).forEach(function(c){c.addEventListener("pointermove",function(e){var r=c.getBoundingClientRect();c.style.setProperty("--mx",(e.clientX-r.left)+"px");c.style.setProperty("--my",(e.clientY-r.top)+"px")})});
+})();
+
+/* ---------- CV ---------- */
+$$(".cv-btn").forEach(function(a){a.addEventListener("click",function(e){
+  e.preventDefault();
+  if(!CV_URL){toast("The CV file has not been added yet. Set CV_URL in the page script.");return}
+  var l=document.createElement("a");l.href=CV_URL;l.target="_blank";l.rel="noopener";document.body.appendChild(l);l.click();l.remove();
+})});
+
+/* ---------- Contact ---------- */
+(function(){
+  $("#copyMail").addEventListener("click",function(){copyText("rshumaila316@gmail.com","Email address copied.")});
+  var form=$("#form"),res=$("#formres");
+  var rules={
+    name:function(v){return v.trim().length>=2?"":"Enter your name (at least 2 characters)."},
+    email:function(v){return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim())?"":"Enter a valid email address, like name@example.com."},
+    message:function(v){return v.trim().length>=10?"":"Write a message of at least 10 characters."}
+  };
+  function check(k){var i=$("#"+k),m=rules[k](i.value),f=$("#f-"+k);f.classList.toggle("err",!!m);$(".msg",f).textContent=m;i.setAttribute("aria-invalid",!!m);return !m}
+  Object.keys(rules).forEach(function(k){$("#"+k).addEventListener("blur",function(){check(k)});$("#"+k).addEventListener("input",function(){if($("#f-"+k).classList.contains("err"))check(k)})});
+  form.addEventListener("submit",function(e){
+    e.preventDefault();res.hidden=true;
+    var bad=Object.keys(rules).filter(function(k){return !check(k)});
+    if(bad.length){$("#"+bad[0]).focus();toast("Please fix the highlighted fields.");return}
+    var body="Name: "+$("#name").value.trim()+"\nEmail: "+$("#email").value.trim()+"\n\n"+$("#message").value.trim();
+    var mail="mailto:rshumaila316@gmail.com?subject="+encodeURIComponent("Message from "+$("#name").value.trim())+"&body="+encodeURIComponent(body);
+    res.innerHTML='<p><strong>Nothing has been sent.</strong> This portfolio has no email service connected. Your message is valid, so copy it and email it to rshumaila316@gmail.com.</p><div class="row"><button class="btn sm primary" type="button" id="cpMsg">'+ic("copy")+' Copy message</button><a class="btn sm" href="'+mail+'">Open email app</a></div>';
+    res.hidden=false;
+    $("#cpMsg").addEventListener("click",function(){copyText("To: rshumaila316@gmail.com\n\n"+body,"Message copied.")});
+  });
+})();
+$("#yr").textContent=new Date().getFullYear();
+
+/* ---------- Reveal ---------- */
+(function(){
+  var els=$$(".reveal");
+  function show(el){el.classList.add("in")}
+  if("IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){show(e.target);io.unobserve(e.target)}})},{threshold:.1});
+    els.forEach(function(el){io.observe(el)});
+  }
+  setTimeout(function(){els.forEach(function(el){if(el.getBoundingClientRect().top<innerHeight*1.2)show(el)})},250);
+  setTimeout(function(){els.forEach(show)},4000);
+})();
+
+/* ---------- Background canvas ---------- */
+(function(){
+  var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function css(n){return getComputedStyle(root).getPropertyValue(n).trim()}
+  var bg=$("#bg"),bx=bg.getContext("2d"),W=0,H=0,dpr=Math.min(devicePixelRatio||1,2);
+  var glyphs=["π","∑","∫","√","f(x)","x²","∂","θ","λ","{ }","</>","=>","∞","Δ"];
+  var items=[],dots=[],tick=0;
+  function size(){W=innerWidth;H=innerHeight;bg.width=W*dpr;bg.height=H*dpr;bx.setTransform(dpr,0,0,dpr,0,0);
+    var n=W<700?9:15;items=[];for(var i=0;i<n;i++)items.push({g:glyphs[i%glyphs.length],x:Math.random()*W,y:Math.random()*H,s:18+Math.random()*24,vx:(Math.random()-.5)*.12,vy:(Math.random()-.5)*.12,r:(Math.random()-.5)*.5});
+    var m=W<700?14:30;dots=[];for(var j=0;j<m;j++)dots.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.14,vy:(Math.random()-.5)*.14});
+  }
+  function draw(){
+    bx.clearRect(0,0,W,H);
+    var grid=css("--grid"),gl=css("--glyph"),ac=css("--accent");
+    bx.strokeStyle=grid;bx.lineWidth=1;bx.beginPath();
+    for(var x=0;x<=W;x+=48){bx.moveTo(x+.5,0);bx.lineTo(x+.5,H)}
+    for(var y=0;y<=H;y+=48){bx.moveTo(0,y+.5);bx.lineTo(W,y+.5)}
+    bx.stroke();
+    bx.globalAlpha=.45;bx.strokeStyle=ac;bx.lineWidth=1.2;
+    for(var c=0;c<2;c++){bx.beginPath();for(var px=0;px<=W;px+=8){var py=H*(.3+c*.4)+Math.sin(px/160+tick*.004+c*2)*38+Math.sin(px/60+tick*.003)*10;px===0?bx.moveTo(px,py):bx.lineTo(px,py)}bx.stroke()}
+    for(var a=0;a<dots.length;a++){var d=dots[a];for(var b=a+1;b<dots.length;b++){var e=dots[b],dx=d.x-e.x,dy=d.y-e.y,dd=dx*dx+dy*dy;if(dd<14000){bx.globalAlpha=.16*(1-dd/14000);bx.beginPath();bx.moveTo(d.x,d.y);bx.lineTo(e.x,e.y);bx.stroke()}}}
+    bx.globalAlpha=.4;bx.fillStyle=ac;dots.forEach(function(d){bx.beginPath();bx.arc(d.x,d.y,2,0,6.283);bx.fill()});
+    bx.globalAlpha=1;bx.fillStyle=gl;bx.textBaseline="middle";
+    items.forEach(function(it){bx.save();bx.translate(it.x,it.y);bx.rotate(it.r);bx.font="500 "+it.s+"px 'IBM Plex Mono',monospace";bx.fillText(it.g,0,0);bx.restore()});
+  }
+  function step(){tick++;
+    items.forEach(function(it){it.x+=it.vx;it.y+=it.vy;if(it.x<-60)it.x=W+40;if(it.x>W+60)it.x=-40;if(it.y<-60)it.y=H+40;if(it.y>H+60)it.y=-40});
+    dots.forEach(function(d){d.x+=d.vx;d.y+=d.vy;if(d.x<0||d.x>W)d.vx*=-1;if(d.y<0||d.y>H)d.vy*=-1});
+  }
+  var last=0;
+  function loop(t){if(!document.hidden&&t-last>33){last=t;step();draw()}requestAnimationFrame(loop)}
+  size();draw();
+  addEventListener("resize",function(){size();draw()});
+  if(!reduce)requestAnimationFrame(loop);
+  window.redrawBg=draw;
+})();
+applyThemeUi();
+</script>
+
+</body></html>
